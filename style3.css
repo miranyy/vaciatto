@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+  }
+
+.menutop{ 
+    background-color: #2A241B;
+    width: 100%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.txt{
+    display: inline-flex;
+    justify-content: space-between;
+    color: white;
+    width: 50%;
+    font-weight: 300;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.juros{
+    font-weight: 600;
+}
+
+header{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    height: 5vh;
+}
+
+nav{
+    width: 40%;
+    display: inline-flex;
+    justify-content: space-between;
+    margin-left: 3%;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 14px;
+    color: #2A241B;
+}
+
+nav a{
+    color: #2A241B;
+}
+
+.botoes{
+    margin-left: 14%;
+    width: 6%;
+    display: inline-flex;
+    justify-content: space-between;
+}
+
+.div{
+    color: #acacac;
+    font-weight: 600;
+}
+
+.aqui{
+    color: #97673D;
+}
+
+.grande{
+    display: flex;
+    justify-content: center;
+    margin-top: 4%;
+}
+
+.produtos{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.item{
+    height: 55vh;
+    width: 24%;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 10vh;
+}
+
+.relogio{
+    height: 40vh;
+}
+
+.nome{
+    margin-top: 7%;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: 3px;
+    font-weight: 500;
+    color: #2A241B;
+}
+
+.preco{
+    color: #97673D;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 6%;
+    letter-spacing: 3px;
+}
+
+.parcela{
+    font-size: 14px;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    color: #2A241B;
+}
+
+.top{
+    display: flex;
+    width: 70%;
+    justify-self: center;
+    margin-top: 10vh;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.filtros{
+    display: inline-flex;
+    gap: 2%;
+}
+
+.filtro{
+    display: inline-flex;
+    gap: 5px;
+    width: 15vb;
+    font-size: 16px;
+}
+
+.filtro svg{
+    margin-top: 0.5vh;
+}
+
+.novenove {
+    font-size: 14px;
+    font-weight: 400;
+    color: #97673D;
+    text-decoration: underline;
+}
+
+
+.novidades{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 6vh;
+}
+
+.titulo{
+    display: inline-flex;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 520;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #2A241B;
+    height: 5vh;
+}
+
+.linha{
+    padding-left: 4%;
+}
+
+.linha2{
+    padding-right: 4%;
+}
+
+.sub{
+    color: #97673D;
+    font-weight: 520;
+    font-size: 15px;
+    letter-spacing: 3px;
+}
